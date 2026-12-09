@@ -1,2 +1,6 @@
 constitution/source/premium.html
 constitution/source/.chrome-profile/
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
